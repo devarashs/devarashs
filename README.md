@@ -14,9 +14,10 @@
 
 Hey, I'm Arash 👋 a backend engineer who likes building things that have to keep working: payments, APIs, infrastructure, and lately a lot of AI agents.
 
-- 🎮 Most recently I led the backend of a live gaming platform with real money flowing through it: payments, a creator marketplace, a game launcher, and the tests and monitoring that kept it all running.
-- 🤖 I've been building AI features: a live world-building product with sandboxed agents and MCP tools, plus real-time voice and memory for long conversations in an internal tool that hasn't been released.
-- 🌐 Before that I ran my own fleet of Linux servers and wrote networking tools in Go, which is where sluice came from.
+- 🛠️ Right now I'm at [Dragonfruit](https://www.dragonfruitmedia.co/), a YouTube growth agency, as IT Systems & Automations Coordinator: automations in Google Apps Script and Make for a company of 80+ people, and a custom MCP server I built from scratch that connects the team's tools to their AI workflows.
+- 🎮 Before that I led the backend of a live gaming platform with real money flowing through it: payments, a creator marketplace, a game launcher, and the tests and monitoring that kept it all running.
+- 🤖 I built AI features there too: a live world-building product with sandboxed agents and MCP tools, plus real-time voice and memory for long conversations in an internal tool that hasn't been released.
+- 🌐 Earlier I ran my own fleet of Linux servers and wrote networking tools in Go, which is where sluice came from.
 - 🔬 On the side I tinker with machine learning: hypergraphs, reinforcement learning and a bit of computer vision.
 
 💬 Curious about my work? Ask my AI at [ask.devarash.icu](https://ask.devarash.icu). It answers from my own notes and shows where each answer came from.
@@ -124,7 +125,7 @@ Self-hosted, privacy-first cloud storage on any S3-compatible backend. In develo
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Research: hypergraphs](https://img.shields.io/badge/research-hypergraphs-8b5cf6?style=flat-square)
 
-Experiments in hypergraph community detection: Node2Vec, DeepWalk and hyper2vec embeddings, clustered with k-means, are the starting point for ordinary Louvain. Starting h-Louvain from them is the goal and isn't implemented yet. Results are preliminary.
+Experiments in hypergraph community detection: Node2Vec, DeepWalk and hyper2vec embeddings, clustered with k-means, are the starting point for Louvain and h-Louvain. The result: these starts mostly don't help, and in the one case that gains, a much cheaper start does about as well.
 
 </td>
 </tr>
